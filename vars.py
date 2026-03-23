@@ -27,7 +27,7 @@ CREDIT = os.environ.get("CREDIT", "𝕞𝕚𝕘𝕙𝕥𝕪 𝕒𝕥𝕠𝕞")
 
 # Owner and Admin Configuration
 OWNER_ID = int(os.environ.get("OWNER_ID", "6252997817"))
-ADMINS = [int(x) for x in os.environ.get("ADMINS", "6252997817,6363345131").split()
+ADMINS = [int(x) for x in os.environ.get("ADMINS", "6252997817").split()
           ]  # Default to owner ID
 
 # Channel Configuration
