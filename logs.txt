@@ -1,0 +1,2 @@
+22-Mar-26 14:57:15 - ERROR - AppX URL resolution failed: Video not available on CDN — all 4 quality URL(s) returned 404. The content may have been removed or is not yet published by the platform. [main.py:1210]
+22-Mar-26 15:10:57 - ERROR - AppX URL resolution failed: Video not available on CDN — all 4 quality URL(s) returned 404. The content may have been removed or is not yet published by the platform. [main.py:1217]
